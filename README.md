@@ -1,8 +1,12 @@
+![A pink clay brain in a jar labelled Marketing Brain, sitting in an open file drawer](.github/brain.jpg)
+
 # Open Marketing Brain
 
-One place that knows everything about your marketing, and every AI you use works from it.
+An open source folder that any AI can run your marketing from. It has your goal, everything you've tried, and what worked.
 
-Any time you do marketing with an AI, it reads what already worked, it writes down what you did and why, a small piece of code checks if it worked, and the next AI starts from there.
+Every time you do marketing with an AI, it reads the folder first. It writes down what you did and why. A small piece of code checks if it worked. The next AI starts from there, whether that's Claude, ChatGPT or whatever comes out next month.
+
+Want the setup sent to you? [Put in your email here](https://boringmarketing.com/brain?utm_source=github&utm_medium=social&utm_campaign=marketing-brain&utm_content=readme).
 
 ## Set it up
 
@@ -19,6 +23,22 @@ Three steps:
 Everything else can wait: more tools, your team, or running it as a database.
 
 [T3 Code](https://t3.codes) is a free app that runs Claude and Codex side by side, if you want both on the same folder.
+
+## The five parts
+
+<img src=".github/five-parts.jpg" width="380" align="right" alt="A file cabinet with five drawers: Knowledge, Memory, Goal, Judge and Tools">
+
+**Knowledge** is what's true about your business. What you sell, who buys it and how you talk. It's in `brand/`.
+
+**Memory** is what you tried, why, and what it did. It's in `log.csv` and `brain/lessons.md`.
+
+**Goal** is one number and a date. It's in `goals.csv`.
+
+**Judge** decides what worked. It's a small program, so the AI never grades its own work. It's in `brain/check.py`.
+
+**Tools** go and get your numbers. `CONNECT.md` tells your AI how.
+
+<br clear="right">
 
 ## Then just do your marketing
 
