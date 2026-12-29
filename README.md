@@ -6,6 +6,8 @@ An open source folder that any AI can run your marketing from. It has your goal,
 
 Every time you do marketing with an AI, it reads the folder first. It writes down what you did and why. A small piece of code checks if it worked. The next AI starts from there, whether that's Claude, ChatGPT or whatever comes out next month.
 
+[Watch me set one up in 16 minutes](https://www.youtube.com/watch?v=azCr5vISa5Y).
+
 Want the setup sent to you? [Put in your email here](https://boringmarketing.com/brain?utm_source=github&utm_medium=social&utm_campaign=marketing-brain&utm_content=readme).
 
 ## Set it up
